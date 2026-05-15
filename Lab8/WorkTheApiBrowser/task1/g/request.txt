@@ -1,0 +1,1 @@
+https://static-maps.yandex.ru/1.x/?ll=63.31001,45.96500&spn=0.020,0.020&l=sat
