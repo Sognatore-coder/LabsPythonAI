@@ -1,0 +1,1 @@
+https://static-maps.yandex.ru/1.x/?ll=86.091051,55.351912&spn=0.003,0.003&l=map
